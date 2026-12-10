@@ -1,0 +1,6 @@
+{
+  "name": "seoul-backdrop",
+  "version": "0.3.0",
+  "description": "Dark green theme over an animated Seoul backdrop with a 12-minute day and night cycle, plus Pacific and Korea clocks over the hanok roof.",
+  "types": "./types/index.d.ts"
+}

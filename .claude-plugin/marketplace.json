@@ -1,0 +1,5 @@
+{
+  "name": "seoul-backdrop",
+  "owner": { "name": "Maxwell-May" },
+  "plugins": [{ "name": "seoul-backdrop", "source": "./" }]
+}
